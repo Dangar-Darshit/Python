@@ -1,4 +1,4 @@
-text = "BANANA".lower()
+text = "BANANA".upper()
 str1 = ""
 
 for i in range(len(text)):
